@@ -1,5 +1,7 @@
 # MiniAEC
 
+This project is DEPRECATED and has been migrated to [MiniAEC Neon](https://github.com/dsrkafuu/mini-aec-neon).
+
 MiniAEC is a Windows 11 x64 tray app for hands-free acoustic echo cancellation.
 
 [简体中文](README.zh.md)
